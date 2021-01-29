@@ -5,6 +5,8 @@ The command prefix is `^`.
 `invite` - Shows the bot invite
 
 `tenorsearch, tenor, gif` - Searches [Tenor](https://tenor.com) with the text you provide. Some GIFs may be NSFW, so you should look out for that.
+
+`vote` - Bot vote links
 ### Random Output
 `cat, randomcat` - Image of a cat
 
