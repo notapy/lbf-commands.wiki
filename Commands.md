@@ -1,1 +1,25 @@
-If you see this you're cool :)
+The command prefix is `^`.
+
+### These Do Something
+`invite` - Shows the bot invite
+`tenorsearch, tenor, gif` - Searches [Tenor](https://tenor.com) with the text you provide. Some GIFs may be NSFW, so you should look out for that.
+### Random Output
+`cat, randomcat` - Image of a cat
+`catfact` - Facts about cats
+`dice` - Sends a number from 1 to 6
+`dog, randomdog` - Image of a dog
+`fox, randomfox` - Image of a fox
+`passphrase` - Randomly generated passphrase
+`person, randomperson` - Some random image of a person
+`randomyomama, randomym` - Randomly generated yo mama joke that probably doesn't make sense
+`statuscat` - Status cats from [http.cat](https://http.cat)
+`twitterbio, tb` - Randomly generated twitter bio
+`word` - Random word
+### Text
+`text` - Takes your text and puts it in a random font
+`geometrydash, geometry, gd` - Same as `text` but with a Geometry Dash font
+`echo` - Sends the same text you put
+### Owner Only
+`bash` - Bash CLI
+
+More commands will be added over time.
