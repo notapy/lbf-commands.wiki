@@ -29,12 +29,16 @@ The command prefix is `^`.
 `twitterbio, tb` - Randomly generated twitter bio
 
 `word` - Random word
+
+`charliebrown, cb` - Sends a random "Bring Me The Head Of Charlie Brown" joke. I don't know if you'll laugh at it.
 ### Text
 `text` - Takes your text and puts it in a random font
 
 `geometrydash, geometry, gd` - Same as `text` but with a Geometry Dash font
 
 `echo` - Sends the same text you put
+### Secrets
+`secret` - Secrets that lie in the bot
 ### Owner Only
 `bash` - Bash CLI
 
