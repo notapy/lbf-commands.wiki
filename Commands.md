@@ -31,6 +31,8 @@ The command prefix is `^`.
 `word` - Random word
 
 `charliebrown, cb` - Sends a random "Bring Me The Head Of Charlie Brown" joke. I don't know if you'll laugh at it.
+
+`sentence` - Generates a random sentence from a whole bunch of scripts
 ### Text
 `text` - Takes your text and puts it in a random font
 
