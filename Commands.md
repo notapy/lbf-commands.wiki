@@ -4,7 +4,7 @@ The command prefix is `^`.
 ### These Do Something
 `invite` - Shows the bot invite
 
-`tenorsearch, tenor, gif` - Searches [Tenor](https://tenor.com) with the text you provide. Some GIFs may be NSFW, so you should look out for that.
+`tenorsearch, tenor, gif {arg}` - Searches [Tenor](https://tenor.com) with the text you provide. Some GIFs may be NSFW, so you should look out for that.
 
 `vote` - Bot vote links
 ### Random Output
@@ -34,13 +34,13 @@ The command prefix is `^`.
 
 `sentence` - Generates a random sentence from a whole bunch of scripts
 ### Text
-`text` - Takes your text and puts it in a random font
+`text {arg}` - Takes your text and puts it in a random font
 
-`geometrydash, geometry, gd` - Same as `text` but with a Geometry Dash font
+`geometrydash, geometry, gd {arg}` - Same as `text` but with a Geometry Dash font
 
-`echo` - Sends the same text you put
+`echo {arg}` - Sends the same text you put
 ### Secrets
-`secret` - Secrets that lie in the bot
+`secret {arg}` - Secrets that lie in the bot
 ### Owner Only
 `bash` - Bash CLI
 
