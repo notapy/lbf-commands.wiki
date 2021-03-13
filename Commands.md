@@ -36,7 +36,7 @@ The command prefix is `^`.
 
 `sentence` - Generates a random sentence from a whole bunch of scripts
 ### Give Me Your Images
-`ascii` - Turns an image into kinda readable ASCII art
+`ascii {image}` - Turns an image into kinda readable ASCII art
 
 ### Text
 `text {arg}` - Takes your text and puts it in a random font
