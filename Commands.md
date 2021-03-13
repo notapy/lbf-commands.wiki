@@ -4,6 +4,8 @@ The command prefix is `^`.
 ### These Do Something
 `invite` - Shows the bot invite
 
+`ping` - Ping thing and do stuff yea woohoo
+
 `tenorsearch, tenor, gif {arg}` - Searches [Tenor](https://tenor.com) with the text you provide. Some GIFs may be NSFW, so you should look out for that.
 
 `vote` - Bot vote links
@@ -33,6 +35,9 @@ The command prefix is `^`.
 `charliebrown, cb` - Sends a random "Bring Me The Head Of Charlie Brown" joke. I don't know if you'll laugh at it.
 
 `sentence` - Generates a random sentence from a whole bunch of scripts
+### Give Me Your Images
+`ascii` - Turns an image into kinda readable ASCII art
+
 ### Text
 `text {arg}` - Takes your text and puts it in a random font
 
